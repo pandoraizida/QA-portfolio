@@ -5,10 +5,10 @@ I'm a QA Engineer with 7+ years of experience in web, desktop, and API testing, 
 This repository showcases my practical QA skills across different areas of software testing, including manual testing, API validation, and test automation using Playwright.
 
 ### Test Automation
-- [End-to-end UI automation with Playwright (JavaScript)](https://github.com/pandoraizida/qa-auto-engineer-javascript-project-Playwright)
 - [End-to-end UI automation with Playwright (TypeScript)](https://github.com/pandoraizida/QA-portfolio/tree/main/auto-testing/playwright-typescript)
 - [Performance testing with k6](https://github.com/pandoraizida/performance_tests_k6)
 - [End-to-End & Integration Test Automation Framework for Backend Services](https://github.com/pandoraizida/ai-first-backend-autotesting)
+- [Android application for mobile testing practice](https://github.com/pandoraizida/cat_in_a_basket_app)
 
 ### QA Practice
 - [Test case design and test documentation examples](https://github.com/pandoraizida/QA-portfolio/tree/main/test-cases)
